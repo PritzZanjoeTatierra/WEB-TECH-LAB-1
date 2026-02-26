@@ -1,0 +1,27 @@
+body {
+	background-color: #ff4681;
+}
+
+h1 {
+	color: white;
+	font-size: 40px;
+	font-family: serif;
+}
+
+p {
+	color: black;
+	font-size: 30px;
+	text-align: center;
+	font-family: sans-serif;
+}
+
+a {
+	color: #fbdcba;
+}
+
+img {
+	width: 600px;
+	height: 300px;
+	display: block;
+	margin: 0 auto;
+}
